@@ -101,6 +101,7 @@ title: Tang I Choi | Data Science Portfolio
         </details>
       </article>
     </div>
+    <p class="links"><a href="https://github.com/mc63151-code/CISC7204-MC631517-2026GitHub/tree/main/cisc7204-BonusAssgn03-2026-MC631517">Bonus Assignment 03 · pandas notebooks</a></p>
   </section>
 </main>
 
